@@ -1,0 +1,15 @@
+name: mock-api
+version: "1"
+command: node
+args: ["server.js"]
+working_dir: /mock-api
+env:
+  APP_VERSION: "1"
+replicas: 10
+resources:
+  cpu: "0.25"
+  memory_mb: 128
+health_check:
+  path: /ping
+  interval_seconds: 2
+  threshold: 3

@@ -1,0 +1,6 @@
+# Must be installed as /etc/rancher/k3s/registries.yaml on vm-worker-k.
+
+mirrors:
+  "<MASTER_IP>:5000":
+    endpoint:
+      - "http://<MASTER_IP>:5000"

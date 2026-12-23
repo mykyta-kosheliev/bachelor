@@ -1,0 +1,5 @@
+# Must be installed as /etc/rancher/k3s/config.yaml on vm-worker-k.
+
+server: https://<MASTER_IP>:6443
+token: <K3S_TOKEN>
+node-ip: <WORKER_K_IP>

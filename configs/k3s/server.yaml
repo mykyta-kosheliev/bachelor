@@ -1,0 +1,12 @@
+# Must be installed as /etc/rancher/k3s/config.yaml on vm-master.
+
+node-ip: <MASTER_IP>
+token: <K3S_TOKEN>
+write-kubeconfig-mode: "0644"
+node-taint:
+  - node-role.kubernetes.io/control-plane=true:NoSchedule
+disable:
+  - traefik
+  - servicelb
+  - metrics-server
+  - local-storage
